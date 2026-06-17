@@ -1,0 +1,1 @@
+Professional Galaxy Source Extractor performs astronomical source detection on Hubble images, estimates background noise, extracts galaxy properties, and generates a scientific catalog containing positions, areas, and brightness values.
